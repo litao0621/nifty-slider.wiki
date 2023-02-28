@@ -1,3 +1,5 @@
+## Attribute
+
 |                          Attributs                           |                         Description                          |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
 |               `<attr name="android:value" />`                |                     Value for the slider                     |
@@ -28,6 +30,42 @@
 |          `<attr name="haloColor" format="color"/>`           |                 The halo color for the thumb                 |
 |        `<attr name="haloRadius" format="dimension"/>`        |                The radius for the thumb halo                 |
 | `<attr name="android:hapticFeedbackEnabled" format="boolean"/>` | Whether a slide touch should have haptic feedback              enabled in tick mode |
+|                                                              |                                                              |
+
+## Method
+
+
+
+|                            Method                            |                         Description                          |
+| :----------------------------------------------------------: | :----------------------------------------------------------: |
+|                    setValue(value: Float)                    |                   Sets the slider’s value                    |
+|                  setValueFrom(value: Float)                  |                 Sets the slider’s value from                 |
+|                   setValueTo(value: Float)                   |                  Sets the slider’s value to                  |
+|                  setStepSize(value: Float)                   |               Sets the step size in tick mode                |
+|           setTrackInnerHPadding(padding: Int = -1)           |         Sets the slider’s inner horizontal padding.          |
+|             setTrackInnerVPadding(padding: Int)              |          Sets the slider’s inner vertical padding.           |
+|           setTrackTintList(color: ColorStateList)            |          Sets the  track’s color of active portion           |
+|       setTrackInactiveTintList(color: ColorStateList)        |          Sets the track’s color of inactive portion          |
+|           setTicksTintList(color: ColorStateList)            | Sets the track’s color of the slider's tick marks for the active portion |
+|       setTicksInactiveTintList(color: ColorStateList)        | Sets the track’s color of the slider's tick marks for the inactive portion |
+|                 setThumbText(text: String?)                  |                    Sets the thumb’s text                     |
+| setTickRadius(@FloatRange(from = 0.0) @Dimension tickRadius: Float) |                 Sets the radius of the  tick                 |
+|  setThumbRadius(@IntRange(from = 0) @Dimension radius: Int)  |                 Sets the radius of the thumb                 |
+|        setThumbWithinTrackBounds(isInBounds: Boolean)        | Sets Whether the thumb only slide  within the track bounds be allowed |
+|         setThumbTintList(thumbColor: ColorStateList)         |             Sets the color of the slider's thumb             |
+|         setThumbTextTintList(color: ColorStateList?)         |              Sets the text  color of the thumb               |
+|                setThumbTextSize(size: Float)                 |              Sets the text  size  of the thumb               |
+|              setThumbTextBold(isBold: Boolean)               |             Sets whether the thumb text are bold             |
+|          setHaloTintList(haloColor: ColorStateList)          |               Sets the halo color of the thumb               |
+|  setHaloRadius(@IntRange(from = 0) @Dimension radius: Int)   |              Sets the halo radius of the thumb               |
+|             setThumbElevation(elevation: Float)              |                 Sets elevation of the thumb                  |
+|    setThumbStrokeColor(thumbStrokeColor: ColorStateList?)    |                Sets stroke color of the thumb                |
+|         setThumbStrokeWidth(thumbStrokeWidth: Float)         |                Sets stroke width of the thumb                |
+|       setThumbShadowColor(@ColorInt shadowColor: Int)        |                Sets shadow color of the thumb                |
+|              setEnableDrawHalo(enable: Boolean)              |             Sets whether the draw halo is enable             |
+|  setOnValueChangeListener(listener: OnValueChangeListener)   | Registers a callback to be invoked when the slider changes(callback float value) |
+| setOnIntValueChangeListener(listener: OnIntValueChangeListener) | Registers a callback to be invoked when the slider changes(callback int value) |
+|  setOnSliderTouchListener(listener: OnSliderTouchListener)   | Registers a callback to be invoked when the slider touch event is being started or stopped |
 |                                                              |                                                              |
 
 
