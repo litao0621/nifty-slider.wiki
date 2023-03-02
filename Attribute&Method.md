@@ -17,6 +17,7 @@
 |    `<attr name="trackInnerVPadding" format="dimension"/>`    |          The inner vertical padding of the slider.           |
 |          `<attr name="thumbColor" format="color"/>`          |               The color of the slider's thumb                |
 |       `<attr name="thumbRadius" format="dimension"/>`        |                   The radius of the thumb                    |
+|       `<attr name="thumbVOffset" format="dimension"/>`       |           The vertical offset of the thumb                  |
 |      `<attr name="thumbElevation" format="dimension"/>`      |                  The elevation of the thumb                  |
 |      `<attr name="thumbStrokeColor" format="color" />`       |                The stroke color for the thumb                |
 |    `<attr name="thumbStrokeWidth" format="dimension" />`     |                The stroke width for the thumb                |
@@ -51,11 +52,13 @@
 |                 setThumbText(text: String?)                  |                    Sets the thumb’s text                     |
 | setTickRadius(@FloatRange(from = 0.0) @Dimension tickRadius: Float) |                 Sets the radius of the  tick                 |
 |  setThumbRadius(@IntRange(from = 0) @Dimension radius: Int)  |                 Sets the radius of the thumb                 |
+|  setThumbVOffset(offset: Int)  |                 Sets the vertical offset of the thumb                 |
 |        setThumbWithinTrackBounds(isInBounds: Boolean)        | Sets Whether the thumb only slide  within the track bounds be allowed |
 |         setThumbTintList(thumbColor: ColorStateList)         |             Sets the color of the slider's thumb             |
 |         setThumbTextTintList(color: ColorStateList?)         |              Sets the text  color of the thumb               |
 |                setThumbTextSize(size: Float)                 |              Sets the text  size  of the thumb               |
 |              setThumbTextBold(isBold: Boolean)               |             Sets whether the thumb text are bold             |
+|        setThumbCustomDrawable(@DrawableRes drawableResId: Int)       |             Sets the custom thumb drawable  of the slider               |
 |          setHaloTintList(haloColor: ColorStateList)          |               Sets the halo color of the thumb               |
 |  setHaloRadius(@IntRange(from = 0) @Dimension radius: Int)   |              Sets the halo radius of the thumb               |
 |             setThumbElevation(elevation: Float)              |                 Sets elevation of the thumb                  |
