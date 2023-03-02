@@ -58,13 +58,14 @@ dependencies {
 
 1. M3 Style  
 [[https://github.com/litao0621/NiftySlider/blob/main/art/m3_style.png|width=480px]]
-
----
-
+<br/>
 
 2. WeRead Style  
 [[https://github.com/litao0621/NiftySlider/blob/main/art/weread_style.png|width=480px]]
+<br/>
 
-
+3. Color Pick Style  
+[[https://github.com/litao0621/NiftySlider/blob/main/art/color_pick_style.gif|width=480px]]
+<br/>
 
 
