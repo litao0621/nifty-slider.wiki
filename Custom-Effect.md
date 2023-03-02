@@ -1,7 +1,7 @@
 ## ITEffect
 
 ``` kotlin
-niftySlider2.apply {
+niftySlider.apply {
     effect = ITEffect(this).apply {
         setStartIcon(R.drawable.icon_font) //the icon for track start position
         setEndIcon(R.drawable.icon_font) //the icon for track end position
@@ -17,3 +17,25 @@ niftySlider2.apply {
         endPadding = 12.dp //the end padding of the icon or text
     }
 ``` 
+
+
+## ColorPickEffect
+
+``` kotlin
+val colorEffect = ColorPickEffect(niftySlider).apply {
+    //Registers a callback to be invoked when the slider changes(callback color inter value)
+    colorValueChangeListener = ColorPickEffect.OnColorValueChangeListener { slider, color, fromUser ->
+
+    }
+
+    //update gradient colors
+    updateColors(
+        intArrayOf(
+            Color.WHITE,
+            Color.BLUE,
+            Color.BLACK
+        )
+    )
+}
+
+```
