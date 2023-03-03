@@ -14,6 +14,10 @@ dependencies {
 }
 
 ```
+
+The latest version is:
+![NiftySliderVersion](https://maven-badges.herokuapp.com/maven-central/io.github.litao0621/nifty-slider/badge.svg)
+
 2. Add it to the  layout file
 
 ``` xml 
