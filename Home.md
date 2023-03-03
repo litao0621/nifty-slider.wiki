@@ -58,14 +58,26 @@ dependencies {
 
 1. M3 Style  
 [[https://github.com/litao0621/NiftySlider/blob/main/art/m3_style.png|width=480px]]
+
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/M3StyleDemoFragment.kt)
 <br/>
 
 2. WeRead Style  
 [[https://github.com/litao0621/NiftySlider/blob/main/art/weread_style.png|width=480px]]
+
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/WeReadDemoFragment.kt)
 <br/>
 
 3. Color Pick Style  
 [[https://github.com/litao0621/NiftySlider/blob/main/art/color_pick_style.gif|width=480px]]
+
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/ColorPickDemoFragment.kt)
+<br/>
+
+4. Custom thumb drawable style  
+[[https://github.com/litao0621/NiftySlider/blob/main/art/custom_thumb_drawable.png|width=480px]]
+
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/WeReadDemoFragment.kt)
 <br/>
 
 
