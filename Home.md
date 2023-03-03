@@ -84,4 +84,12 @@ The latest version is:
     [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/CustomThumbDemoFragment.kt)
 <br/>
 
+5. Lottie file thumb style   
+[[https://github.com/litao0621/NiftySlider/blob/main/art/lottie_anim_style.gif|width=480px]]
+
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/CustomThumbWithLottieDemoFragment.kt)
+<br/>
+
+
+
 
