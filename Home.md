@@ -77,7 +77,7 @@ dependencies {
 4. Custom thumb drawable style  
 [[https://github.com/litao0621/NiftySlider/blob/main/art/custom_thumb_drawable.png|width=480px]]
 
-    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/WeReadDemoFragment.kt)
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/CustomThumbDemoFragment.kt)
 <br/>
 
 
