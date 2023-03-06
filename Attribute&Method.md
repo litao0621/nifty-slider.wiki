@@ -18,6 +18,8 @@
 |    `<attr name="trackCornersRadius" format="dimension"/>`    |          The radius of the track corners.           |
 |          `<attr name="thumbColor" format="color"/>`          |               The color of the slider's thumb                |
 |       `<attr name="thumbRadius" format="dimension"/>`        |                   The radius of the thumb                    |
+|       `<attr name="thumbWidth" format="dimension"/>`        |                   The width of the thumb                    |
+|       `<attr name="thumbHeight" format="dimension"/>`        |                   The height of the thumb                    |
 |       `<attr name="thumbVOffset" format="dimension"/>`       |           The vertical offset of the thumb                  |
 |      `<attr name="thumbElevation" format="dimension"/>`      |                  The elevation of the thumb                  |
 |      `<attr name="thumbStrokeColor" format="color" />`       |                The stroke color for the thumb                |
@@ -54,6 +56,7 @@
 |                 setThumbText(text: String?)                  |                    Sets the thumb’s text                     |
 | setTickRadius(@FloatRange(from = 0.0) @Dimension tickRadius: Float) |                 Sets the radius of the  tick                 |
 |  setThumbRadius(@IntRange(from = 0) @Dimension radius: Int)  |                 Sets the radius of the thumb                 |
+|  setThumbWidthAndHeight(thumbWidth: Int,thumbHeight: Int)  |                 Sets the width and height of the thumb.this conflicts with the [setThumbRadius]                 |
 |  setThumbVOffset(offset: Int)  |                 Sets the vertical offset of the thumb                 |
 |        setThumbWithinTrackBounds(isInBounds: Boolean)        | Sets Whether the thumb only slide  within the track bounds be allowed |
 |         setThumbTintList(thumbColor: ColorStateList)         |             Sets the color of the slider's thumb             |
