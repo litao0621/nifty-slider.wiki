@@ -1,5 +1,7 @@
 ## ITEffect
 
+- Add an icon or text for the track starting and ending
+
 ``` kotlin
 niftySlider.apply {
     effect = ITEffect(this).apply {
@@ -38,4 +40,35 @@ val colorEffect = ColorPickEffect(niftySlider).apply {
     )
 }
 
+```
+## AnimationEffect
+
+- Add animation to the clc
+
+``` kotlin
+val animEffect = AnimationEffect(niftySlider).apply {
+    animDuration = 500L  //animation duration
+
+    srcTrackHeight = 3.dp //source track height
+    srcThumbHeight = 6.dp //source thumb height
+    srcThumbWidth = 6.dp  //source thumb width
+    srcThumbRadius = 3.dp //source thumb radius
+    srcThumbColor = thumbColor //source thumb color
+    srcTrackColor = thumbTrackColor //source track color
+    srcInactiveTrackColor = thumbInactiveColor //source inactive track color
+
+    targetTrackHeight = 12.dp //target track height
+    targetThumbHeight = 16.dp //target thumb height
+    targetThumbWidth = 8.dp //target thumb width
+    targetThumbRadius = 5.dp //target thumb radius
+    targetThumbColor = Color.WHITE //target thumb color
+    targetTrackColor = ColorUtils.setAlphaComponent(Color.WHITE, 0xDD) //target track color
+    targetInactiveTrackColor = ColorUtils.setAlphaComponent(Color.WHITE, 0x33) //target inactive track color
+
+    animationListener = object : AnimationEffect.OnAnimationChangeListener {
+        override fun onEnd(slider: NiftySlider) {
+            //do something on animation end
+        }
+    }
+}
 ```
