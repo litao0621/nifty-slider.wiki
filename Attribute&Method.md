@@ -15,6 +15,7 @@
 |       `<attr name="trackHeight" format="dimension"/>`        |                   The height of the track.                   |
 |    `<attr name="trackInnerHPadding" format="dimension"/>`    |         The inner horizontal padding of the slider.          |
 |    `<attr name="trackInnerVPadding" format="dimension"/>`    |          The inner vertical padding of the slider.           |
+|    `<attr name="trackCornersRadius" format="dimension"/>`    |          The radius of the track corners.           |
 |          `<attr name="thumbColor" format="color"/>`          |               The color of the slider's thumb                |
 |       `<attr name="thumbRadius" format="dimension"/>`        |                   The radius of the thumb                    |
 |       `<attr name="thumbVOffset" format="dimension"/>`       |           The vertical offset of the thumb                  |
@@ -45,6 +46,7 @@
 |                  setStepSize(value: Float)                   |               Sets the step size in tick mode                |
 |           setTrackInnerHPadding(padding: Int = -1)           |         Sets the slider’s inner horizontal padding.          |
 |             setTrackInnerVPadding(padding: Int)              |          Sets the slider’s inner vertical padding.           |
+|             setTrackCornersRadius(radius: Int)              |          Sets the radius of the track corners.           |
 |           setTrackTintList(color: ColorStateList)            |          Sets the  track’s color of active portion           |
 |       setTrackInactiveTintList(color: ColorStateList)        |          Sets the track’s color of inactive portion          |
 |           setTicksTintList(color: ColorStateList)            | Sets the track’s color of the slider's tick marks for the active portion |
