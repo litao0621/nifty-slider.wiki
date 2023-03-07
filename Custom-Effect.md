@@ -48,6 +48,7 @@ val colorEffect = ColorPickEffect(niftySlider).apply {
 ``` kotlin
 val animEffect = AnimationEffect(niftySlider).apply {
     animDuration = 500L  //animation duration
+    endAnimDelay = 1000L //end animation delay
 
     srcTrackHeight = 3.dp //source track height
     srcThumbHeight = 6.dp //source thumb height
