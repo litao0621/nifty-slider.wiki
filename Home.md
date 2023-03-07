@@ -96,6 +96,13 @@ The latest version is:
     [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/TiktokStyleDemoFragment.kt)
 <br/>
 
+7. BiliBili Style   
+[[https://github.com/litao0621/NiftySlider/blob/main/art/bilibili_style.gif|width=480px]]
+
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/BiliBiliDemoFragment.kt)
+<br/>
+
+
 
 
 
