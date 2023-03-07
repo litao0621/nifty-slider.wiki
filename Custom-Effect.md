@@ -43,7 +43,7 @@ val colorEffect = ColorPickEffect(niftySlider).apply {
 ```
 ## AnimationEffect
 
-- Add animation to the clc
+- Add animation to the sliders
 
 ``` kotlin
 val animEffect = AnimationEffect(niftySlider).apply {
@@ -64,6 +64,9 @@ val animEffect = AnimationEffect(niftySlider).apply {
     targetThumbColor = Color.WHITE //target thumb color
     targetTrackColor = ColorUtils.setAlphaComponent(Color.WHITE, 0xDD) //target track color
     targetInactiveTrackColor = ColorUtils.setAlphaComponent(Color.WHITE, 0x33) //target inactive track color
+
+    //Sets the interpolator of this animation effect
+    setInterpolator(FastOutLinearInInterpolator())
 
     animationListener = object : AnimationEffect.OnAnimationChangeListener {
         override fun onEnd(slider: NiftySlider) {
