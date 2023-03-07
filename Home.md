@@ -78,17 +78,25 @@ The latest version is:
     [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/ColorPickDemoFragment.kt)
 <br/>
 
-4. Custom thumb drawable style  
+4. Custom Thumb Drawable Style  
 [[https://github.com/litao0621/NiftySlider/blob/main/art/custom_thumb_drawable.png|width=480px]]
 
     [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/CustomThumbDemoFragment.kt)
 <br/>
 
-5. Lottie file thumb style   
+5. Lottie Animation style   
 [[https://github.com/litao0621/NiftySlider/blob/main/art/lottie_anim_style.gif|width=480px]]
 
     [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/CustomThumbWithLottieDemoFragment.kt)
 <br/>
+
+6. Tiktok Style   
+[[https://github.com/litao0621/NiftySlider/blob/main/art/tiktok_style.gif|width=480px]]
+
+    [View Demo](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/TiktokStyleDemoFragment.kt)
+<br/>
+
+
 
 
 
