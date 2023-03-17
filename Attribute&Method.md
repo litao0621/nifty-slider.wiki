@@ -70,6 +70,9 @@
 |    setThumbStrokeColor(thumbStrokeColor: ColorStateList?)    |                Sets stroke color of the thumb                |
 |         setThumbStrokeWidth(thumbStrokeWidth: Float)         |                Sets stroke width of the thumb                |
 |       setThumbShadowColor(@ColorInt shadowColor: Int)        |                Sets shadow color of the thumb                |
+|       showThumb(animated:Boolean = true,delayMillis:Long = 0)        |                Show thumb on sliders               |
+|       hideThumb(animated:Boolean = true,delayMillis:Long = 0)        |                Hide thumb on sliders              |
+|       toggleThumbVisibility(animated:Boolean = true)        |                Toggle thumb visibility              |
 |              setEnableDrawHalo(enable: Boolean)              |             Sets whether the draw halo is enable             |
 |  setOnValueChangeListener(listener: OnValueChangeListener)   | Registers a callback to be invoked when the slider changes(callback float value) |
 | setOnIntValueChangeListener(listener: OnIntValueChangeListener) | Registers a callback to be invoked when the slider changes(callback int value) |
