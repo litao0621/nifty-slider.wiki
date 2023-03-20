@@ -34,7 +34,11 @@
 |          `<attr name="haloColor" format="color"/>`           |                 The halo color for the thumb                 |
 |        `<attr name="haloRadius" format="dimension"/>`        |                The radius for the thumb halo                 |
 | `<attr name="android:hapticFeedbackEnabled" format="boolean"/>` | Whether a slide touch should have haptic feedback              enabled in tick mode |
-|                                                              |                                                              |
+|   `<attr name="tipViewVisible" format="boolean"/> `  |              Whether to show the tip view                 |
+|   `<attr name="tipViewVerticalOffset" format="dimension"/> `  |             The vertical offset for tip view                 |
+|   `<attr name="tipViewBackground" format="color"/> `  |             The background color for tip view                 |
+|   `<attr name="tipViewTextColor" format="color"/> `  |             The text color for tip view                 |
+|   `<attr name="tipTextAutoChange" format="boolean"/> `  |             Whether the tip text is auto change                 |
 
 ## Method
 
@@ -74,6 +78,11 @@
 |       hideThumb(animated:Boolean = true,delayMillis:Long = 0)        |                Hide thumb on sliders              |
 |       toggleThumbVisibility(animated:Boolean = true)        |                Toggle thumb visibility              |
 |              setEnableDrawHalo(enable: Boolean)              |             Sets whether the draw halo is enable             |
+|              setTipViewVisibility(visibility: Boolean)              |             Sets whether the tip view are visible             |
+|              setTipVerticalOffset(offset: Int)              |             Sets the tip view vertical offset             |
+|              setTipBackground(@ColorInt color:Int)              |             Sets the tip view background color             |
+|              setTipTextColor(@ColorInt color:Int)              |             Sets the tip view text color             |
+|              setTipTextAutoChange(isAutoChange:Boolean)             |             Sets the tip text auto change             |
 |  setOnValueChangeListener(listener: OnValueChangeListener)   | Registers a callback to be invoked when the slider changes(callback float value) |
 | setOnIntValueChangeListener(listener: OnIntValueChangeListener) | Registers a callback to be invoked when the slider changes(callback int value) |
 |  setOnSliderTouchListener(listener: OnSliderTouchListener)   | Registers a callback to be invoked when the slider touch event is being started or stopped |
