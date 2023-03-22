@@ -102,6 +102,14 @@ The latest version is:
     [View Sample](https://github.com/litao0621/NiftySlider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/BiliBiliDemoFragment.kt)
 <br/>
 
+8. YouTube video preview style    
+[[https://github.com/litao0621/nifty-slider/blob/main/art/youtube_style.gif|width=480px]]
+
+    [View Sample](https://github.com/litao0621/nifty-slider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/YouTubeDemoFragment.kt)
+<br/>
+
+
+
 
 
 
