@@ -39,6 +39,7 @@
 |   `<attr name="tipViewBackground" format="color"/> `  |             The background color for tip view                 |
 |   `<attr name="tipViewTextColor" format="color"/> `  |             The text color for tip view                 |
 |   `<attr name="tipTextAutoChange" format="boolean"/> `  |             Whether the tip text is auto change                 |
+|   `<attr name="enableProgressAnim" format="boolean"/> `  |             Whether the enable to perform animations when the progress changes                 |
 
 ## Method
 
