@@ -76,3 +76,26 @@ val animEffect = AnimationEffect(niftySlider).apply {
     }
 }
 ```
+
+
+## ChartEffect
+
+- Add graph to the sliders
+
+``` kotlin
+val chartEffect = ChartEffect(niftySlider).apply {
+    chartColor = Color.parseColor("#33FFFFFF") //graph color
+    chartMaxHeight = 28f.dp //graph max height
+
+    //update graph key points, point x corresponds to the slider progress ,point y is popularity value and will be automatically converted.
+    updateKeyPoint(mutableListOf(
+        PointF(0f,10f),
+        PointF(5f,50f),
+        PointF(10f,70f),
+        PointF(90f,10f),
+        PointF(95f,180f),
+        PointF(100f,10f),
+    ))
+}
+
+```
