@@ -108,7 +108,11 @@ The latest version is:
     [View Sample](https://github.com/litao0621/nifty-slider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/YouTubeDemoFragment.kt)
 <br/>
 
+9. YouTube graph style    
+[[https://github.com/litao0621/nifty-slider/blob/main/art/youtube_chart_style.gif|width=480px]]
 
+    [View Sample](https://github.com/litao0621/nifty-slider/blob/main/simple/src/main/java/com/litao/niftyslider/fragment/YouTubeChartDemoFragment.kt)
+<br/>
 
 
 
