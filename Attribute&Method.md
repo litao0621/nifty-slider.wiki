@@ -40,6 +40,7 @@
 |   `<attr name="tipViewTextColor" format="color"/> `  |             The text color for tip view                 |
 |   `<attr name="tipTextAutoChange" format="boolean"/> `  |             Whether the tip text is auto change                 |
 |   `<attr name="enableProgressAnim" format="boolean"/> `  |             Whether the enable to perform animations when the progress changes                 |
+|   `<attr name="sliderTouchMode"/> `  |             Change user touch mode(Including 1.disable touch， 2.disable click touch, etc)               |
 
 ## Method
 
@@ -84,6 +85,8 @@
 |              setTipBackground(@ColorInt color:Int)              |             Sets the tip view background color             |
 |              setTipTextColor(@ColorInt color:Int)              |             Sets the tip view text color             |
 |              setTipTextAutoChange(isAutoChange:Boolean)             |             Sets the tip text auto change             |
+|              setTipViewClippingEnabled(enable: Boolean)             |             Sets whether the tip view will be fully within the bounds             |
+|              setTouchMode(mode: Int)             |             Sets the slider touch mode             |
 |  setOnValueChangeListener(listener: OnValueChangeListener)   | Registers a callback to be invoked when the slider changes(callback float value) |
 | setOnIntValueChangeListener(listener: OnIntValueChangeListener) | Registers a callback to be invoked when the slider changes(callback int value) |
 |  setOnSliderTouchListener(listener: OnSliderTouchListener)   | Registers a callback to be invoked when the slider touch event is being started or stopped |
