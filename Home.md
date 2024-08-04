@@ -121,6 +121,16 @@ The latest version is:
     [View Sample](https://github.com/litao0621/nifty-slider/blob/main/sample/src/main/java/com/litao/niftyslider/fragment/IndicatorStyle1Fragment.kt)
 <br/>
 
+10. Vertical Mode   
+[[https://github.com/litao0621/nifty-slider/blob/main/art/vertical%20mode.gif|width=480px]]
+
+    [View Sample](https://github.com/litao0621/nifty-slider/blob/main/sample/src/main/java/com/litao/niftyslider/fragment/VerticalFragment.kt)
+<br/>
+
+
+
+
+
 
 
 
